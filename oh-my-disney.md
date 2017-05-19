@@ -1,5 +1,3 @@
-# Oh My Disney
-
 ## Header by category
 
 The custom header by category can be configured uploading an image to the media
